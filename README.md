@@ -18,23 +18,23 @@ sudo ./offboard.sh carol
 ## Results
 
 ### Users and groups
-![Users and groups](01-users.png)
+![Users and groups](linux%20screenshots/01-users.png)
 
 ### Department folder permissions
-![Folder permissions](02-folders.png)
+![Folder permissions](linux%20screenshots/02-folders.png)
 
 ### Access test
 Alice (IT) can create a file in the IT folder. Bob (HR) is denied.
 
-![Access test](03-access-test.png)
+![Access test](linux%20screenshots/03-access-test.png)
 
 ### Offboarding
-![Offboarding](04-offboard.png)
+![Offboarding](linux%20screenshots/04-offboard.png)
 
 ### Verification
 The account is locked and expired, and the home folder backup exists.
 
-![Verification](05-verify.png)
+![Verification](linux%20screenshots/05-verify.png)
 
 ## What I practiced
 Bash scripting, user and group management, Linux permissions (setgid), account lockout and backups.
