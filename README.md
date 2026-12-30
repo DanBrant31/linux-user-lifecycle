@@ -18,18 +18,18 @@ sudo ./offboard.sh carol
 ## Results
 
 ### Users and groups
-![Users and groups] 01-users.png
+![Users and groups](01-users.png)
 
 ### Department folder permissions
-![Folder permissions] 02-folders.png
+![Folder permissions](02-folders.png)
 
 ### Access test
 Alice (IT) can create a file in the IT folder. Bob (HR) is denied.
 
-![Access test] 03-access-test.png
+![Access test](03-access-test.png)
 
 ### Offboarding
-![Offboarding] 04-offboard.png
+![Offboarding](04-offboard.png)
 
 ### Verification
 The account is locked and expired, and the home folder backup exists.
