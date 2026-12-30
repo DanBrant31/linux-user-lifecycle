@@ -34,7 +34,7 @@ Alice (IT) can create a file in the IT folder. Bob (HR) is denied.
 ### Verification
 The account is locked and expired, and the home folder backup exists.
 
-![Verification] 05-verify.png
+![Verification](05-verify.png)
 
 ## What I practiced
 Bash scripting, user and group management, Linux permissions (setgid), account lockout and backups.
